@@ -10,6 +10,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
+
+    <style>
+      .coming-soon-art { background: linear-gradient(135deg, #101d31, #173c4b); display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 12px; }
+      .coming-soon-art .mini-art-icon { font-size: 2.8rem; color: #70e0d0; }
+      .coming-soon-art .mini-art-label { letter-spacing: .16em; }
+      .coming-soon-card { opacity: .92; }
+    </style>
 </head>
 <body>
   <header class="site-header">
@@ -24,29 +31,26 @@
 
   <main>
     <section class="hero section" id="home">
-      <div class="container hero-grid">
+      <div class="hero-grid container">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-line"></span> HELLO, WELCOME TO MY PORTFOLIO</p>
-          <p class="hero-intro">Hi, I'm</p>
-          <h1>Sakthivel <span>T.</span></h1>
+          <p class="eyebrow"><span class="eyebrow-line"></span> HELLO, I'M</p>
+          <h1>Sakthivel <span>S.</span></h1>
           <h2>AI &amp; Data Science Student</h2>
-          <p class="hero-text">I’m passionate about building practical technology solutions with programming, artificial intelligence and data. I enjoy turning ideas into useful applications and continuously improving through hands-on learning.</p>
-          <div class="hero-actions"><a class="button button-primary" href="#projects">Explore My Work <span>↗</span></a><a class="button button-quiet" href="#contact">Get In Touch</a></div>
-          <div class="hero-meta"><span><i class="status-dot"></i> Open to learning &amp; opportunities</span><span>Based in Erode, India</span></div>
+          <p class="hero-text">Building intelligent solutions with code and creativity. I enjoy turning ideas into practical applications through AI, software development and data-driven problem solving.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#projects">View Projects <span>↗</span></a><a class="button button-quiet" href="#contact">Let's Connect</a></div>
+          <div class="hero-socials"><a href="https://github.com/sakthivsb2005-del/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a><a href="https://www.linkedin.com/in/sakthivel-t-b5a28b36b" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a><a href="mailto:sakthivsb2005@gmail.com" aria-label="Email">@</a></div>
+          <div class="hero-meta"><span><i class="status-dot"></i> Open to opportunities</span><span>Erode, India</span></div>
         </div>
         <div class="hero-visual">
-          <div class="visual-glow"></div><div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
-          <div class="profile-card">
-            <img class="profile-photo" src="assets/profile.jpg" alt="Professional portrait of Sakthivel T" />
-            <div class="profile-caption"><span class="caption-label">AI &amp; DATA SCIENCE</span><strong>Sakthivel T.</strong><small>Learn. Build. Improve.</small></div>
-          </div>
-          <div class="floating-tag tag-top">AI <span>✦</span></div><div class="floating-tag tag-bottom">CODE / CREATE / REPEAT</div>
-          <div class="visual-number">01 <span>— PORTFOLIO</span></div>
+          <div class="hero-shape hero-shape-one"></div><div class="hero-shape hero-shape-two"></div><div class="visual-glow"></div>
+          <div class="portrait-wrap"><img class="profile-photo" src="assets/profile.png" alt="Sakthivel wearing a navy blazer, white shirt and tie" /></div>
+          <div class="floating-tag tag-top"><span class="tag-symbol">✦</span> AI &amp; DATA SCIENCE</div>
+          <div class="floating-tag tag-bottom">BUILD · LEARN · CREATE</div>
+          <div class="portrait-note"><span class="note-dot"></span> Turning ideas into solutions</div>
         </div>
       </div>
       <div class="hero-bottom container"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>2026</span></div>
     </section>
-
     <section class="section section-light" id="about">
       <div class="container section-grid">
         <div class="section-index">01 / INTRODUCTION</div>
@@ -91,6 +95,14 @@
             <div class="mini-project-art tomato-art"><span class="mini-art-icon">◉</span><span class="mini-art-label">TOMATO LIVE / PROJECT 03</span></div>
             <div class="mini-project-info"><p class="project-label">PROJECT 03 <span>LIVE</span></p><h3>Tomato Live</h3><p>Built a backend service for food-order dispatch and live delivery tracking. The FastAPI application supports customer, restaurant and rider roles, JWT-based authentication, order-state management, rider assignment, payment webhooks and real-time tracking updates through Server-Sent Events (SSE).</p><ul class="project-points"><li>FastAPI backend served with Uvicorn, with JWT authentication and role-based workflows</li><li>Async dispatch workflow that offers orders to nearby available riders</li><li>Live order status, rider-location and ETA updates using SSE</li><li>AI-assisted delay classification and support responses using the Anthropic API when configured</li></ul><div class="tag-list"><span>Python</span><span>FastAPI</span><span>Uvicorn</span><span>JWT</span><span>SSE</span><span>Anthropic API</span></div><a class="project-visit" href="https://tomato-live-ycqj.onrender.com/docs" target="_blank" rel="noopener noreferrer">View API Docs <span>↗</span></a><a class="project-visit" href="https://github.com/sakthivsb2005-del/tomato-live" target="_blank" rel="noopener noreferrer">View Source Code <span>↗</span></a></div>
           </article>
+          <article class="project-link-card">
+            <div class="mini-project-art flowboard-art"><span class="mini-art-icon">▦</span><span class="mini-art-label">FLOWBOARD / PROJECT 04</span></div>
+            <div class="mini-project-info"><p class="project-label">PROJECT 04 <span>LIVE</span></p><h3>FlowBoard</h3><p>A modern task management board built with React and JavaScript. Organize tasks across columns, set priorities and due dates, add labels, and quickly find work with search and keyboard shortcuts. Tasks are saved in browser local storage.</p><ul class="project-points"><li>Three-column task board with drag-and-drop organization</li><li>Create, edit, delete and search tasks with priorities, labels and due dates</li><li>Keyboard shortcuts, command menu and light/dark themes</li></ul><div class="tag-list"><span>React</span><span>JavaScript</span><span>CSS</span><span>LocalStorage</span></div><a class="project-visit" href="https://flowboard-qrvk.onrender.com" target="_blank" rel="noopener noreferrer">Visit FlowBoard <span>↗</span></a><a class="project-visit" href="https://github.com/sakthivsb2005-del/flowboard" target="_blank" rel="noopener noreferrer">View Source Code <span>↗</span></a></div>
+          </article>
+          <article class="project-link-card coming-soon-card">
+            <div class="mini-project-art coming-soon-art"><span class="mini-art-icon">✦</span><span class="mini-art-label">UP NEXT / PROJECT 05</span></div>
+            <div class="mini-project-info"><p class="project-label">PROJECT 05 <span>COMING SOON</span></p><h3>Something New</h3><p>I'm currently working on another project. Stay tuned for a new application built with creativity, problem-solving and modern technology.</p><div class="tag-list"><span>In Development</span><span>Coming Soon</span></div></div>
+          </article>
         </div>
       </div>
     </section>
@@ -109,7 +121,7 @@
     </section>
 
     <section class="section contact-section" id="contact">
-      <div class="container contact-wrap"><div class="section-index">05 / SAY HELLO</div><p class="kicker">HAVE AN IDEA OR OPPORTUNITY?</p><h2>Let's build something<br><em>meaningful.</em></h2><p class="contact-copy">Interested in connecting, collaborating or discussing technology? Feel free to reach out.</p><a class="button button-light" href="mailto:sakthivsb2005@gmail.com">Email <span>↗</span></a>
+      <div class="container contact-wrap"><div class="section-index">05 / SAY HELLO</div><p class="kicker">HAVE AN IDEA OR OPPORTUNITY?</p><h2>Let's build something<br><em>meaningful.</em></h2><p class="contact-copy">Interested in connecting, collaborating or discussing technology? Feel free to reach out.</p><a class="button button-light" href="mailto:sakthivsb2005@gmail.com">Send Me an Email <span>↗</span></a>
         <div class="contact-details"><a href="mailto:sakthivsb2005@gmail.com">sakthivsb2005@gmail.com</a><a href="tel:+919688800908">+91 96888 00908</a><a href="https://github.com/sakthivsb2005-del/" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/sakthivel-t-b5a28b36b" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><span>Erode, India</span></div>
       </div>
     </section>
